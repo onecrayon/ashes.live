@@ -9,7 +9,7 @@
 
       <h2>Versions of Ashes</h2>
 
-      <p>Ashes was originally released in 2015 and distributed with white packaging under the title <strong>Ashes: Rise of the Phoenixborn</strong>. After its cancellation in 2019, it was re-released in 2021 as <strong>Ashes Reborn</strong> with an updated ruleset, significant changes to cards, and new red packaging. Original Ashes and Ashes Reborn are not compatible, but if you own original white box content Plaid Hat <a href="https://www.plaidhatgames.com/product/ashes-reborn-15-upgrade-kit/">sells an upgrade kit</a> to bring it into the Reborn era.</p>
+      <p>Ashes was originally released in 2015 and distributed with white packaging under the title <strong>Ashes: Rise of the Phoenixborn</strong>. After its cancellation in 2019, it was re-released in 2021 as <strong>Ashes Reborn</strong> with an updated ruleset, significant changes to cards, and new red packaging. Original Ashes and Ashes Reborn are not compatible without significant card errata replacements.</p>
 
       <p>The first new content released for Ashes Reborn were the decks that added Time dice to the pool, but following that Plaid Hat released a cycle of expansions called <strong>Red Rains</strong> in which players can battle either one another or against automated opponents called Chimera.</p>
 
